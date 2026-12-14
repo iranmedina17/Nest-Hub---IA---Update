@@ -1,0 +1,46 @@
+[
+  {
+    "id": "art002e021278",
+    "file": "tierra-luna.jpg",
+    "title": "La Tierra sobre el horizonte lunar",
+    "category": "Tierra",
+    "credit": "NASA",
+    "url": "https://images-assets.nasa.gov/image/art002e021278/art002e021278~large.jpg",
+    "position": "center 48%",
+    "src": "/assets/tierra-luna.jpg",
+    "source": "https://images.nasa.gov/details/art002e021278"
+  },
+  {
+    "id": "carina_nebula",
+    "file": "nebulosa-carina.jpg",
+    "title": "Acantilados cósmicos de Carina",
+    "category": "Astronomía",
+    "credit": "NASA / ESA / CSA / STScI",
+    "url": "https://images-assets.nasa.gov/image/carina_nebula/carina_nebula~large.jpg",
+    "position": "center center",
+    "src": "/assets/nebulosa-carina.jpg",
+    "source": "https://images.nasa.gov/details/carina_nebula"
+  },
+  {
+    "id": "iss030e119777",
+    "file": "aurora.jpg",
+    "title": "Aurora sobre nuestro planeta",
+    "category": "Tierra",
+    "credit": "NASA / ISS",
+    "url": "https://images-assets.nasa.gov/image/iss030e119777/iss030e119777~large.jpg",
+    "position": "center center",
+    "src": "/assets/aurora.jpg",
+    "source": "https://images.nasa.gov/details/iss030e119777"
+  },
+  {
+    "id": "iss045e013851",
+    "file": "paisaje-orbital.jpg",
+    "title": "Un paisaje desde la Estación Espacial",
+    "category": "Paisajes",
+    "credit": "NASA / ISS",
+    "url": "https://images-assets.nasa.gov/image/iss045e013851/iss045e013851~large.jpg",
+    "position": "center center",
+    "src": "/assets/paisaje-orbital.jpg",
+    "source": "https://images.nasa.gov/details/iss045e013851"
+  }
+]

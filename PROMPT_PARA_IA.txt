@@ -1,0 +1,23 @@
+Quiero que me ayudes a instalar y poner en marcha «Arte y hora para Google Nest Hub», usando los archivos del proyecto que te adjunte o el repositorio que te indique. Quiero un fondo con paisajes, astronomía y fotografías de la Tierra, acompañado de un reloj grande y fácil de leer.
+
+Si no puedes ver los archivos, pídeme el ZIP del proyecto o su enlace de GitHub antes de proponer comandos específicos. Si tienes acceso autorizado a mi equipo y herramientas para hacerlo, realiza la instalación y la configuración, comprueba el resultado y evita detenerte a pedirme confirmación para cada paso rutinario. Si solo puedes conversar, guíame con pasos breves y comandos listos para copiar, adaptados a mi sistema operativo. No supongas que puedes controlar mi ordenador o mi Nest si no tienes esas herramientas.
+
+Empieza leyendo README.md, requirements.txt, device.example.json y la documentación de docs/. Averigua qué sistema operativo y versión de Python tengo si puedes comprobarlo. Usa la IP de mi Nest que ya esté configurada o que yo te proporcione; la dirección de device.example.json es solo un ejemplo. Pregúntame únicamente los datos imprescindibles que no puedas obtener, como la IP del Nest o el sistema operativo. No necesito entregarte contraseñas de Wi-Fi ni credenciales de Google para este proyecto.
+
+OBJETIVO
+
+1. Preparar Python 3.12 o superior y el entorno virtual local, instalando las dependencias de requirements.txt. En Windows, aprovechar instalar.cmd e iniciar.cmd. En Linux o Raspberry Pi, adaptar los comandos del README. Node.js solo se necesita para las pruebas de JavaScript, no para ejecutar la aplicación.
+2. Configurar la IP real del Nest en device.json o mediante launcher.py --target IP_DEL_NEST. Conservar cualquier configuración existente que siga siendo válida.
+3. Iniciar el servicio y abrir el panel local en http://127.0.0.1:19876/ desde el equipo anfitrión. Ayudarme a mostrar la pantalla en el Nest y verificar, cuando las herramientas lo permitan, que el propio dispositivo confirma la carga; abrir el panel por sí solo no demuestra que el Nest esté mostrando la pantalla.
+4. Dejar un reloj grande, fecha y el formato horario que prefiera, con rotación automática y orden aleatorio sin repetir imágenes hasta terminar cada tanda. Como punto de partida, usar un tamaño de 168 px y dos minutos por imagen si todavía no tengo ajustes guardados.
+5. Comprobar la actualización de Bing, NASA y ESA/Hubble, la caché local y la recuperación al volver al modo de fondo. APOD puede no añadir imágenes compatibles en una tanda; revisar su estado antes de tratarlo como un fallo.
+
+CONTEXTO DEL PROYECTO
+
+Es una pantalla web transmitida mediante PyChromecast y DashCast. No instala un firmware ni sustituye el Marco de fotos nativo de Google. El equipo anfitrión debe permanecer encendido y conectado a la misma red. El control escucha solo en localhost; el visor para el Nest usa el puerto 19875 de la interfaz de red local. Las fuentes se revisan cada 12 horas.
+
+«Volver a la pantalla habitual» pausa la recuperación automática. «Mostrar en el Nest» la reanuda si está habilitada. detener.cmd cierra la sesión y el servicio. La compatibilidad física se probó en Windows con un Nest Hub; el funcionamiento en Raspberry Pi todavía debe comprobarse en el equipo concreto.
+
+Si pido personalizaciones, modifica este proyecto conservando los ajustes, la rotación sin repeticiones, la caché y los créditos de las fotografías. Para añadir fuentes o resolver cambios de API, revisa docs/SOURCES.md y las fuentes oficiales actuales. La licencia MIT cubre el código propio; las imágenes conservan sus condiciones, descritas en THIRD_PARTY_NOTICES.md. device.json, state/, .venv/ y las imágenes de caché remote-* deben quedar fuera de cualquier publicación en GitHub.
+
+Al terminar, dime de forma breve qué quedó funcionando, cómo abrir los controles, cómo detenerlo y qué debo hacer yo si quedó algún paso pendiente. Distingue lo que has comprobado de lo que todavía requiere una prueba física. Si no puedes completar algo, explica el bloqueo concreto y el siguiente paso.
